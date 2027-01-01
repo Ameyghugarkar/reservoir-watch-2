@@ -262,6 +262,7 @@ date,surface_area_sqkm,cloud_cover_pct,reservoir_name
 2026-12-19,6.7568,10.0,Khadakwasla
 2026-12-24,6.6455,9.0,Khadakwasla
 2026-12-29,6.4474,0.0,Khadakwasla
+2026-12-31,6.4549,0.0,Khadakwasla
 2020-01-05,8.6307,15.1,Panshet
 2020-01-15,10.5424,0.8,Panshet
 2020-01-20,13.1216,0.1,Panshet
@@ -525,6 +526,7 @@ date,surface_area_sqkm,cloud_cover_pct,reservoir_name
 2026-12-19,11.0912,10.0,Panshet
 2026-12-24,11.2731,9.0,Panshet
 2026-12-29,10.5609,0.0,Panshet
+2026-12-31,11.1793,0.0,Panshet
 2020-01-05,0.9684,15.1,Temghar
 2020-01-15,0.5415,0.8,Temghar
 2020-01-20,1.1065,0.1,Temghar
@@ -788,6 +790,7 @@ date,surface_area_sqkm,cloud_cover_pct,reservoir_name
 2026-12-19,2.699,10.0,Temghar
 2026-12-24,2.4863,9.0,Temghar
 2026-12-29,2.2142,0.0,Temghar
+2026-12-31,2.1642,0.0,Temghar
 2020-01-05,14.2658,15.1,Varasgaon
 2020-01-15,16.1538,0.8,Varasgaon
 2020-01-20,18.4659,0.1,Varasgaon
@@ -1051,3 +1054,4 @@ date,surface_area_sqkm,cloud_cover_pct,reservoir_name
 2026-12-19,17.5237,10.0,Varasgaon
 2026-12-24,17.7504,9.0,Varasgaon
 2026-12-29,16.5919,0.0,Varasgaon
+2026-12-31,17.5998,0.0,Varasgaon
